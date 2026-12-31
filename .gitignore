@@ -1,0 +1,6 @@
+LOCAL.md
+.claude/worktrees/
+node_modules/
+.venv/
+__pycache__/
+fieldwork/runs/*-fake/
