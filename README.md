@@ -10,6 +10,5 @@ The first experiment is a baseline with no music in it: [`fieldwork/`](fieldwork
 | [`md/`](md/README.md) | the repo's documents, the [plans](md/plans/README.md) among them |
 | [`AGENTS.md`](AGENTS.md) | working rules for agents and people |
 | [`state.md`](state.md) | what is true now |
-| [`next.md`](next.md) | what to do next, in order |
 
 Laid out from [repo-template](https://github.com/markreveley/repo-template); last synced in [`md/docs/repo-template-sync.md`](md/docs/repo-template-sync.md).
