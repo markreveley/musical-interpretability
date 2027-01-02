@@ -1,6 +1,6 @@
 # The third experiment: who hears whom
 
-> Status: open · waits on an agent
+> Status: open · waits on the operator
 
 It comes after [the group with an instrument](2027-01-01-give-the-group-an-instrument.md). In order:
 
